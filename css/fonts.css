@@ -1,0 +1,4 @@
+/* Fontes Press Start 2P (CodeMan38) e VT323 (Peter Hull), licença SIL OFL 1.1.
+   Ficam guardadas junto do app (pasta fonts/): nada é baixado de outro site. */
+@font-face{font-family:'Press Start 2P';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/press-start-2p.woff2) format('woff2')}
+@font-face{font-family:'VT323';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/vt323.woff2) format('woff2')}
